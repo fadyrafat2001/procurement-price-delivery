@@ -14,7 +14,7 @@ Which suppliers combine higher receipt cost with delivery shortfalls?
 - **Price variance is rising:** EGP 3,900 in July, 5,000 in August, 7,600 in September.
 - Delays are short everywhere (average 1.1 to 1.2 days per delivered line). Four lines were not delivered.
 
-![supplier scorecard](supplier_scorecard.png)
+![supplier scorecard](images/supplier_scorecard.svg)
 
 ## Method
 Receipt-price variance = received kg x (actual price - standard price), kept separate from consumed-material variance. On-time rate uses delivered lines only. Fill rate = received kg / ordered kg, so undelivered lines count as zero received.
